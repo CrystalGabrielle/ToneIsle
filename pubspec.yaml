@@ -1,0 +1,22 @@
+name: toneisle
+description: "音屿 ToneIsle - Android 音频剪辑工具"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # 应用私有目录：临时 PCM、峰值缓存、覆盖备份、导出中间文件
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
