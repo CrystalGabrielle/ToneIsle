@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101F4C"/><stop offset="0.52" stop-color="#4A6CFF"/><stop offset="1" stop-color="#060C20"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7AD7FF" stop-opacity="0.55"/><stop offset="1" stop-color="#25E6D9" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7AD7FF"/><stop offset="0.5" stop-color="#25E6D9"/><stop offset="1" stop-color="#4A6CFF"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A6CFF" stop-opacity="0.2"/><stop offset="0.5" stop-color="#25E6D9"/><stop offset="1" stop-color="#4A6CFF" stop-opacity="0.2"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#25E6D9" stop-opacity="0.3"/><stop offset="1" stop-color="#25E6D9" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="512" height="512" rx="123"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <path d="M81.92 0V512M0 81.92H512" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="2"/>
+    <path d="M163.84 0V512M0 163.84H512" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="2"/>
+    <path d="M245.76 0V512M0 245.76H512" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="2"/>
+    <path d="M327.68 0V512M0 327.68H512" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="2"/>
+    <path d="M409.6 0V512M0 409.6H512" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="2"/>
+    <path d="M491.52 0V512M0 491.52H512" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="2"/>
+    <circle cx="256" cy="256" r="190" fill="url(#halo)"/>
+    <circle cx="256" cy="256" r="182" fill="none" stroke="#7AD7FF" stroke-opacity="0.3" stroke-width="5"/>
+    <circle cx="256" cy="256" r="223" fill="none" stroke="#7AD7FF" stroke-opacity="0.3" stroke-width="5"/>
+    <path d="M 111 196 A 182 182 0 0 1 194 110" fill="none" stroke="#25E6D9" stroke-width="13" stroke-linecap="round"/>
+    <path d="M 440 344 A 223 223 0 0 1 375 452" fill="none" stroke="#4A6CFF" stroke-width="13" stroke-linecap="round"/>
+    <circle cx="404" cy="123" r="11" fill="#7AD7FF"/>
+    <path d="M82 369 Q256 266 430 369" fill="none" stroke="url(#hill)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M113 399H399" stroke="#7AD7FF" stroke-opacity="0.45" stroke-width="6" stroke-linecap="round"/>
+    <path d="M138.2 204.8V256.0" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M167.7 181.8V279.0" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M197.1 148.5V312.3" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M226.6 112.6V348.2" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M256.0 158.7V302.1" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M285.4 186.9V273.9" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M314.9 133.1V327.7" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M344.3 169.0V291.8" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M373.8 197.1V263.7" stroke="url(#wave)" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <rect x="3" y="3" width="506" height="506" rx="121" fill="none" stroke="url(#rim)" stroke-width="7"/>
+</svg>
